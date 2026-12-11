@@ -12,8 +12,8 @@
     "test": "vitest run --passWithNoTests"
   },
   "dependencies": {
-    "@ai-sdk/openai": "4.0.106",
-    "@ai-sdk/openai-compatible": "^3.0.82",
+    "@ai-sdk/openai": "4.0.130",
+    "@ai-sdk/openai-compatible": "^3.0.100",
     "@ringwise/domain": "workspace:*",
     "@ringwise/shared": "workspace:*",
     "ai": "^7.0.159",
