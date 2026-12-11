@@ -22,7 +22,7 @@
     "bullmq": "^6.3.11",
     "drizzle-orm": "^0.45.4",
     "ioredis": "^6.0.0",
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "openai": "^7.28.0",
     "pdf-parse": "2.4.5",
     "tesseract.js": "^7.0.0",
